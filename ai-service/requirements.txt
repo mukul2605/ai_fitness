@@ -1,0 +1,30 @@
+# Web Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.6.0
+python-multipart==0.0.6
+
+# AI and ML - using latest compatible versions
+openai>=1.10.0
+langchain>=0.1.0
+langgraph>=0.0.20
+langchain-openai>=0.0.5
+langchain-community>=0.0.20
+
+# Vector Database
+qdrant-client==1.7.0
+
+# Database
+pymongo==4.6.0
+
+# Document Processing
+pypdf==3.17.1
+python-docx==1.1.0
+
+# Utilities
+python-dotenv==1.0.0
+requests==2.31.0
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
